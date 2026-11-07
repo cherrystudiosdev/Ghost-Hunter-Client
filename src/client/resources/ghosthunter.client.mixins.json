@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "package": "dev.ghosthunter.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CameraMixin",
+    "ClientPacketMixin",
+    "ClockMixin",
+    "CommonPacketMixin",
+    "EffectFogMixin",
+    "EntityPushMixin",
+    "FishingHookAccess",
+    "GameModeAccess",
+    "GameModeMixin",
+    "GameRendererMixin",
+    "HudMixin",
+    "InputMixin",
+    "KeyboardInputMixin",
+    "LevelExtractorMixin",
+    "LightmapMixin",
+    "LivingEntityMixin",
+    "LocalPlayerMixin",
+    "MinecraftMixin",
+    "MouseMixin",
+    "PlayerMixin",
+    "WeatherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

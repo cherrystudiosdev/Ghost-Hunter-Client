@@ -1,0 +1,85 @@
+Calculating task graph as configuration cache cannot be reused because file 'build.gradle' has changed.
+
+> Configure project :
+Fabric Loom: 1.19.4
+The Configuration.setVisible(boolean) method has been deprecated. This is scheduled to be removed in Gradle 11. Consult the upgrading guide for further information: https://docs.gradle.org/9.8.2/userguide/upgrading_version_9.html#deprecate-visible-property
+
+> Task :validateAccessWidener NO-SOURCE
+> Task :clean
+> Task :processTestResources NO-SOURCE
+> Task :compileJava NO-SOURCE
+> Task :processIncludeJars
+> Task :processGametestResources
+> Task :processClientResources
+> Task :sourcesJar
+> Task :processResources
+> Task :classes
+> Task :checkstyleMain NO-SOURCE
+> Task :spotbugsMain NO-SOURCE
+> Task :compileClientJava
+> Task :clientClasses
+> Task :jar
+> Task :assemble
+> Task :compileTestJava
+> Task :testClasses
+> Task :checkstyleClient
+
+> Task :test
+
+CoreTest > malformedUtf8AndDeepJsonReject() PASSED
+
+CoreTest > strictSettingTypesAndColorRoundTrip() PASSED
+
+CoreTest > friendsAreCanonicalAndValidated() PASSED
+
+> Task :compileGametestJava
+> Task :gametestClasses
+> Task :checkstyleGametest
+
+> Task :test
+
+CoreTest > enumWrapsAndRejectsUnknownValues() PASSED
+
+CoreTest > profileNamesRejectDeviceNamesAndTraversal() PASSED
+
+CoreTest > faultDisablesOnlyTheFailingModuleAndRunsCleanup() PASSED
+
+CoreTest > commandParserValidatesPrefixControlsAndArityBudget() PASSED
+
+CoreTest > corruptProfileResetsAndMissingProfilePreservesCurrentState() PASSED
+
+CoreTest > numericBoundsAndStepping() PASSED
+
+CoreTest > cardinalRotationsAndRayBoxIntersection() PASSED
+
+CoreTest > keyResolutionUses26_3PhysicalKeys() PASSED
+
+CoreTest > profileRoundTrip() PASSED
+
+> Task :checkstyleTest
+
+> Task :test
+
+FuzzTest > unicodeJsonAndCommandsAreBounded PASSED
+
+FuzzTest > rotationsRayAndTimerStayFinite PASSED
+
+FuzzTest > numericSettingsAlwaysRemainInRange PASSED
+
+FuzzTest > corruptBytesNeverEscape PASSED
+
+FuzzTest > friendAndProfileInputsCannotTraverse PASSED
+
+FuzzTest > enumAndBindSetAreSafe PASSED
+
+> Task :spotbugsTest
+> Task :spotbugsClient
+> Task :spotbugsGametest
+> Task :check
+> Task :build
+
+[Incubating] Problems report is available at: file:///C:/Users/TARIK/WindowsNotAppFiles/ghost-hunter-client-template-26.3/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 39s
+17 actionable tasks: 17 executed
+Configuration cache entry stored.

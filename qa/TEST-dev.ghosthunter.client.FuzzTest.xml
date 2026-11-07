@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.ghosthunter.client.FuzzTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-07T17:27:51.182Z" hostname="LAPTOP-IMMV60PE" time="3.726">
+  <properties/>
+  <testcase name="unicodeJsonAndCommandsAreBounded" classname="dev.ghosthunter.client.FuzzTest" time="2.516"/>
+  <testcase name="rotationsRayAndTimerStayFinite" classname="dev.ghosthunter.client.FuzzTest" time="0.304"/>
+  <testcase name="numericSettingsAlwaysRemainInRange" classname="dev.ghosthunter.client.FuzzTest" time="0.112"/>
+  <testcase name="corruptBytesNeverEscape" classname="dev.ghosthunter.client.FuzzTest" time="0.26"/>
+  <testcase name="friendAndProfileInputsCannotTraverse" classname="dev.ghosthunter.client.FuzzTest" time="0.161"/>
+  <testcase name="enumAndBindSetAreSafe" classname="dev.ghosthunter.client.FuzzTest" time="0.266"/>
+  <system-out><![CDATA[timestamp = 2026-11-07T20:27:53.789685, FuzzTest:unicodeJsonAndCommandsAreBounded = 
+                              |-----------------------jqwik-----------------------
+tries = 1500                  | # of calls to property
+checks = 1500                 | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 5          | # of all combined edge cases
+edge-cases#tried = 5          | # of edge cases tried in current run
+seed = 6363723329576076714    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-07T20:27:54.104625800, FuzzTest:rotationsRayAndTimerStayFinite = 
+                              |-----------------------jqwik-----------------------
+tries = 1000                  | # of calls to property
+checks = 1000                 | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 729        | # of all combined edge cases
+edge-cases#tried = 170        | # of edge cases tried in current run
+seed = -7287469123194516303   | random seed to reproduce generated values
+
+
+timestamp = 2026-11-07T20:27:54.215895200, FuzzTest:numericSettingsAlwaysRemainInRange = 
+                              |-----------------------jqwik-----------------------
+tries = 1000                  | # of calls to property
+checks = 1000                 | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 10         | # of all combined edge cases
+edge-cases#tried = 10         | # of edge cases tried in current run
+seed = 3297642714211167370    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-07T20:27:54.479101900, FuzzTest:corruptBytesNeverEscape = 
+                              |-----------------------jqwik-----------------------
+tries = 1500                  | # of calls to property
+checks = 1500                 | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 10         | # of all combined edge cases
+edge-cases#tried = 10         | # of edge cases tried in current run
+seed = 5903170214550825352    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-07T20:27:54.641303500, FuzzTest:friendAndProfileInputsCannotTraverse = 
+                              |-----------------------jqwik-----------------------
+tries = 1000                  | # of calls to property
+checks = 1000                 | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 5          | # of all combined edge cases
+edge-cases#tried = 5          | # of edge cases tried in current run
+seed = 8712004476530836191    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-07T20:27:54.908740700, FuzzTest:enumAndBindSetAreSafe = 
+                              |-----------------------jqwik-----------------------
+tries = 1000                  | # of calls to property
+checks = 1000                 | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 5          | # of all combined edge cases
+edge-cases#tried = 5          | # of edge cases tried in current run
+seed = 1574257972830729429    | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

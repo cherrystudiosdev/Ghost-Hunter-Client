@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.ghosthunter.client.gametest",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["OptionsFixtureMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "ghosthunter-tests",
+  "version": "1.0.0",
+  "name": "Ghost Hunter Client Tests",
+  "environment": "client",
+  "entrypoints": {"fabric-client-gametest": ["dev.ghosthunter.client.GhostHunterGameTest"]},
+  "mixins": [{"config": "ghosthunter.gametest.mixins.json", "environment": "client"}],
+  "depends": {"ghosthunter": "*", "fabric-client-gametest-api-v1": "*"}
+}
+

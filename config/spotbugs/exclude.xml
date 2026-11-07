@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FindBugsFilter>
+    <!-- Mixin applies these handlers to the target before the JVM sees them. -->
+    <Match>
+        <Class name="~dev\.ghosthunter\.client\.mixin\..+Mixin"/>
+        <Bug pattern="BC_IMPOSSIBLE_CAST,BC_IMPOSSIBLE_INSTANCEOF"/>
+    </Match>
+    <Match>
+        <Class name="dev.ghosthunter.client.mixin.LivingEntityMixin"/>
+        <Field name="noJumpDelay"/>
+        <Bug pattern="URF_UNREAD_FIELD"/>
+    </Match>
+    <!-- The accessors are injected into their vanilla targets at runtime. -->
+    <Match>
+        <Or>
+            <And><Class name="dev.ghosthunter.client.modules.PlayerModules"/><Method name="fish"/></And>
+            <And><Class name="dev.ghosthunter.client.modules.WorldModules"/><Method name="send"/></And>
+        </Or>
+        <Bug pattern="BC_UNCONFIRMED_CAST"/>
+    </Match>
+    <!-- These references represent intentionally shared client-thread services or vanilla object identity. -->
+    <Match>
+        <Or>
+            <And><Class name="dev.ghosthunter.client.config.ConfigStore"/><Method name="&lt;init&gt;"/></And>
+            <And><Class name="dev.ghosthunter.client.modules.PlayerModules"/><Method name="buffer"/></And>
+            <And><Class name="dev.ghosthunter.client.modules.PlayerModules"/><Method name="keepCrafting"/></And>
+        </Or>
+        <Bug pattern="EI_EXPOSE_REP2"/>
+    </Match>
+</FindBugsFilter>
