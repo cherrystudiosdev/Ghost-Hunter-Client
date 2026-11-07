@@ -151,5 +151,7 @@ Every module has a persistent bind. Settings shown are in addition to the bind.
 
 
 
-#   G h o s t - H u n t e r - C l i e n t  
+#   G h o s t - H u n t e r - C l i e n t 
+ 
+ #   G h o s t - H u n t e r - C l i e n t  
  
