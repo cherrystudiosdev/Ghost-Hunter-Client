@@ -155,7 +155,7 @@ The compiled JAR will be at `build/libs/ghosthunter-1.0.0.jar`.
 
 > **Please read this before using the client.**
 >
-> Ghost Hunter Client is intended for **your own singleplayer worlds** and for **servers where such utilities are explicitly allowed**. Most multiplayer servers prohibit cheating and will ban accounts that use it. Following the [Minecraft EULA](https://www.minecraft.net/en-us/eula) and each server's rules is **your responsibility**. The authors are not responsible for bans or any other consequences of misuse.
+> Each server's rules is **your responsibility**. The authors are not responsible for bans or any other consequences of misuse.
 >
 > This project is not affiliated with, endorsed by, or associated with Mojang Studios or Microsoft.
 
