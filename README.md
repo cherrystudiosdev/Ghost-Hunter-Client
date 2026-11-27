@@ -155,7 +155,7 @@ The compiled JAR will be at `build/libs/ghosthunter-1.0.0.jar`.
 
 > **Please read this before using the client.**
 >
-> Each server's rules is **your responsibility**. The authors are not responsible for bans or any other consequences of misuse.
+> It is your responsibility to comply—or not to comply—with the rules of each individual server. The authors are not liable for any bans or any other consequences that may arise as a result of misuse.
 >
 > This project is not affiliated with, endorsed by, or associated with Mojang Studios or Microsoft.
 
